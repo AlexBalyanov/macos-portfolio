@@ -1,8 +1,11 @@
+import Navbar from "@components/Navbar.tsx";
 
 function App() {
 
   return (
-    <h1>hey</h1>
+    <main>
+      <Navbar />
+    </main>
   )
 }
 
